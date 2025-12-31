@@ -1,4 +1,5 @@
 
+
 python test_db.py
 python test_search.py
 python -m src.pipeline.train_word2vec
